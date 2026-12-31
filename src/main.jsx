@@ -1,0 +1,14 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+// import App from "./App.jsx";
+// import App from "./App1.jsx";
+// import App from "./App2.jsx";
+import App from "./fragement.jsx";
+import App from "./expression.jsx";
+import App from "./attribute+externalcss.jsx"
+
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);
